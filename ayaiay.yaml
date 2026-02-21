@@ -1,0 +1,29 @@
+apiVersion: v1
+kind: Pack
+metadata:
+  name: well-formed-outcome
+  version: 1.0.0
+  display_name: Well-Formed Outcome
+  description: Verwandelt vage Wuensche wie 'mehr Sicherheit' oder 'irgendwann ein Haus' in messbare, terminierte und priorisierte
+    Ziele mit konkreten Messgroessen.
+  repository: https://github.com/philippfrenzel/well-formed-outcome
+  license: MIT
+  author:
+    name: Philipp Frenzel
+  keywords:
+  - goals
+  - nlp
+  - planning
+  - outcome
+  - coaching
+spec:
+  skills:
+  - name: well-formed-outcome
+    display_name: Well-Formed Outcome
+    description: Verwandelt vage Wuensche wie 'mehr Sicherheit' oder 'irgendwann ein Haus' in messbare, terminierte und priorisierte
+      Ziele mit konkreten Messgroessen.
+    path: ./skills/SKILL.md
+    tags:
+    - ziele
+    - nlp
+    - planung
